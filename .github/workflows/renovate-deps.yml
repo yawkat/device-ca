@@ -31,6 +31,11 @@ jobs:
       - name: Allow unprivileged user namespaces
         run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
 
+      # The update script bind-mounts the flake's own source store path into bwrap, but nothing builds it: Nix leaves
+      # the flake source virtual (lazy trees), so the path doesn't exist and bwrap fails. Archiving copies it there.
+      - name: Put the flake source in the store
+        run: nix flake archive .
+
       - name: Regenerate nix/deps.json
         run: nix build .#server.mitmCache.updateScript && ./result
 
