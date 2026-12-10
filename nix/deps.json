@@ -691,25 +691,25 @@
   "io/micrometer#micrometer-bom/1.17.1": {
    "pom": "sha256-/lzzlAPyQpb4mfAUslGWpnC9j2L/HIdheC1QwcTitMw="
   },
-  "io/micronaut#micronaut-aop/5.2.25": {
-   "jar": "sha256-+TbM6YAwuxActsyMQpctPyoCAFvR78e/kgopruqbdU8=",
-   "module": "sha256-xcORmsOqppgV/Zw4PZETQiLBZ8rCEpxpzBwpCfgfLXI=",
-   "pom": "sha256-GrOle0cDcZ1zgSY2Z/V4RIWs0Ic2XT4oqKu594TOMKE="
+  "io/micronaut#micronaut-aop/5.2.27": {
+   "jar": "sha256-g9gQhaUUkhRsz+i0IUUn12AU3TOxutqV6BNzIiKQkRs=",
+   "module": "sha256-7KXH44PwWe4mL/4u2L1ULMD50GraDdtFsyFEAgiR77g=",
+   "pom": "sha256-m4wRE/ptX/tGT0jYenWoy9kP1Wg1tXr9TmqAAHPpKss="
   },
-  "io/micronaut#micronaut-buffer-netty/5.2.25": {
-   "jar": "sha256-l0mDXpkcWoxrvpXGlcUMHlS8AIPs/xUrg6EQxP9Vpw0=",
-   "module": "sha256-q8wMeNIc6YE58RITQ2tMRbjLgZJ0i4RW3uYNqsjJPJw=",
-   "pom": "sha256-8zqvU8nbPxCrcmEy1cXperV45tw1pKHo3GKt/yKZeYA="
+  "io/micronaut#micronaut-buffer-netty/5.2.27": {
+   "jar": "sha256-d4YfyYxLyUU6JrVhBPAHPBX5UR/s0TRoY1+tDwUaYRU=",
+   "module": "sha256-ukE6piqs+TMgPSaESYy3LdKIE2QnIG4EZB5lGz0YWHY=",
+   "pom": "sha256-bOgkQd3WXSaCPLzzm75EbCRi52tCE59fR4qG69S3a8M="
   },
-  "io/micronaut#micronaut-context-propagation/5.2.25": {
-   "jar": "sha256-d0MMoewUHB6RKopP/hWeFgmvH4PfdkBkCZ+W9gAcCEg=",
-   "module": "sha256-7/OmPO5NHX/tHPTAjhPQ6N9bjDPsCSAFaBLgk9/dX84=",
-   "pom": "sha256-FJz6U80xffT6oqYJabkZIIVFfZ6zwvXxcPMOvZjutvk="
+  "io/micronaut#micronaut-context-propagation/5.2.27": {
+   "jar": "sha256-S423cthyObnm1+PFn29RNjpITIB93rrIDxwDnXz8CCM=",
+   "module": "sha256-J2JxOJRLICVGFvgszhdD3zkxNAoJP2+M7HFTdGKFou0=",
+   "pom": "sha256-lTcN8cjd+Pa95qqs6idOV+IbfR3DApSwg6KURI7pivs="
   },
-  "io/micronaut#micronaut-context/5.2.25": {
-   "jar": "sha256-i1bdKK5VujYfOkqD6zXHT0JlwomdXIQgCVA3mJO7hzE=",
-   "module": "sha256-sw7TUH+k+iZdpuoBnafts2LACnSes8NeswPXqdCjGtk=",
-   "pom": "sha256-8WKn60eOk1YnZifKPSLY/SOTMUWPtVB0Gcp1Xxed4Jc="
+  "io/micronaut#micronaut-context/5.2.27": {
+   "jar": "sha256-ic/TL+gCaaz6hvaQj79Vq2774XgwZBuP1ugM2r7isXw=",
+   "module": "sha256-DCZshF7LEXbthwBjPYwtNIJzXj9hC2r257Ms3Vf15eI=",
+   "pom": "sha256-DAwNtJ84XySG1PbPzHQRmDlLvHWB9MQp1jBkti8cAZk="
   },
   "io/micronaut#micronaut-core-bom/5.1.6": {
    "module": "sha256-Bulf9oOUpOpoQRGnYhRSxIRJB15/z7mtlRhhRjj8wMQ=",
@@ -719,9 +719,9 @@
    "module": "sha256-+pLa6MZk8nOFmqpSZjGUKQopVTdMZjf+viB2V53iwws=",
    "pom": "sha256-VCCR0n6xQ/sT8HN8p0Q36fiGspGX5gL42RuULrGYuw8="
   },
-  "io/micronaut#micronaut-core-bom/5.2.25": {
-   "module": "sha256-2ItGyXPp9Vxd6bJ4OvQG/4xSHznlIVyXqleR9BZ91DM=",
-   "pom": "sha256-krhQoWSXohIhgNbdo+q9LgmO8PU0vNy1P/3kD3jKjms="
+  "io/micronaut#micronaut-core-bom/5.2.27": {
+   "module": "sha256-1Tbx75pwr6Xz24xHF8Hq8pBgvO9OEXhEXFktLy3tyg8=",
+   "pom": "sha256-6SVrn1K/+sEVuuNS5qhu/0dV7wG2HbA20z0AQqgdcyc="
   },
   "io/micronaut#micronaut-core-bom/5.2.4": {
    "module": "sha256-9Gyry86XcC/s6y47QaNFFoUC2hRrlTZggvKuA1LqcMA=",
@@ -731,100 +731,100 @@
    "module": "sha256-Mw/FgtBxx1rXPJLmltKwwSINzGTD8yBbJY1IOhPVdGM=",
    "pom": "sha256-c1NEuzolOs7NuGAcSZ5O4/zJJQOGxWsJEAhabPmaTRU="
   },
-  "io/micronaut#micronaut-core-processor/5.2.25": {
-   "jar": "sha256-vAw+CsF0nM05CpWC3mHzthIIOrRAMfxSX/uzaLgvM/0=",
-   "module": "sha256-2KbVb4va9Ra08iJcHPGkUtFivr26OIhIa1FsDoficAM=",
-   "pom": "sha256-Nyjl1jOTZmevtTDG6249KEu7kABaQtOwVX1VMPzMUAU="
+  "io/micronaut#micronaut-core-processor/5.2.27": {
+   "jar": "sha256-4A3E5LgIgKkR4EkwCrSsbrIE4lLxLEG9HIQ2NDsBR1o=",
+   "module": "sha256-QGlKds7wag+SUlKAyb1nsMrowGLGGQ4MCJT58qorb1Q=",
+   "pom": "sha256-9g1mQ850dGII7F9Dv/Ooyl+VG8brrdSu+Na5mq1qazQ="
   },
-  "io/micronaut#micronaut-core-reactive/5.2.25": {
-   "jar": "sha256-0JafojpGkiJ5Q4duvG1xdcx8eUo4TaBc0tMyR2yMtbA=",
-   "module": "sha256-cwHAZ9s3JYyT1zjZr0IHawUHMZ3/LoYbqdpLUsqL30M=",
-   "pom": "sha256-bkb/kZBWMzN10HKh4BVSEzGKSWdMMCsJvXqqBmaHWVU="
+  "io/micronaut#micronaut-core-reactive/5.2.27": {
+   "jar": "sha256-KDFjW+XUa+IOjyaETCuF5TwPTngdK5ZjEu51/zVwL5c=",
+   "module": "sha256-NWD3h3Q6xyDhtpg3AlnCEB9ixU/6SPpyZagHwAfDQsA=",
+   "pom": "sha256-vRzR9EDv8onOIVRuCcy2NkSkndlnitvVcl8WLOdrl6o="
   },
-  "io/micronaut#micronaut-core/5.2.25": {
-   "jar": "sha256-hEfpnhrZhiP0VRahdgSLNkLlT+81a7Vsby+p+Qh7mNU=",
-   "module": "sha256-3Dr8tmEuh+xoRpw305wPtBQuH7McFtj+yW+cEWs1I7U=",
-   "pom": "sha256-YuyHVguia7Ad9iXQ+JfHbOOZUmNdiNvEhZYt6IY25s4="
+  "io/micronaut#micronaut-core/5.2.27": {
+   "jar": "sha256-BhfZTV7NSSAE6GA1xDiSJJhQcnKt2qRea83T2375u8I=",
+   "module": "sha256-90KT62ndpa79NkglNrMVYO9XxMfVMzORfSr9bkr9UBo=",
+   "pom": "sha256-29cLtK78bYG4Y4dhp8hMmPYZwtFfP3UUJ2Aj8MsEmhk="
   },
-  "io/micronaut#micronaut-discovery-core/5.2.25": {
-   "jar": "sha256-OWEEEO6m9HIQdWm9GmXn+xKcaJNjBR9B4L9Gnt3J9FU=",
-   "module": "sha256-j7pU/KTFrKsr4K4b7n2P/dC3Q7oKXWpeXeb0P/HMbCU=",
-   "pom": "sha256-+A7I1pQdGDE8nYRtayHk8PU2bHct0smg57KPbR8ffhM="
+  "io/micronaut#micronaut-discovery-core/5.2.27": {
+   "jar": "sha256-DCU/WaEp/oM9Ke5FT+28a3kvHvhfvyLzMQLXssARhJk=",
+   "module": "sha256-aXD1hnEomZ+J6/pUUIkReIXQtEScSWuHiHwmfERYdyw=",
+   "pom": "sha256-o2M05d2vlYCFVQjqHzH49fbntbCJQac1+lRC+M675a0="
   },
-  "io/micronaut#micronaut-graal/5.2.25": {
-   "jar": "sha256-QEfH8DcEO32kQ0qOvc7VL2J0cHq/oWwHa7T/ZIcMaj0=",
-   "module": "sha256-2ULWjfYLgvnt7iQgGYPifWMEFhTYXlAfiOgTqoDvIBg=",
-   "pom": "sha256-cOPauiPrQY4mQd6xwblfclTjSChgSLhO54C8P67F/oE="
+  "io/micronaut#micronaut-graal/5.2.27": {
+   "jar": "sha256-X0NzW3yewQNEXhFwV0nV/TjuYFgdDF7PZTIwsvzqLjY=",
+   "module": "sha256-oPJTftC58DPXVBbHGhkzGdNMWJrBfGXlGq6FEWologk=",
+   "pom": "sha256-X2awTTXfTN2rXltxFf88vNnfAsxbwrrX0imc6uJaUKw="
   },
-  "io/micronaut#micronaut-http-client-core/5.2.25": {
-   "jar": "sha256-5BNgXwDv1qm8AQiJN736dK/kEzOd9IyvE4/BL0t0meE=",
-   "module": "sha256-cS1m/oRpIwERAh5Q+tCM3toHtq/2t87dXvf9w7dp3iY=",
-   "pom": "sha256-ZWSpSh9gphf35xSzE1I2Fve+RXxRFLgAmru4CrWSC1Y="
+  "io/micronaut#micronaut-http-client-core/5.2.27": {
+   "jar": "sha256-fah+HLPV//5YJqD6z+VKZbU1T3DfBZ3Do4Ykoy7Ky8M=",
+   "module": "sha256-dGYjrirDO7QvZUEGQbXiNTMtVRuuZjqzvfuNoUpgSoU=",
+   "pom": "sha256-Ul3daLco+1UsLFsxNL1dM4dX0wHueN31jx5hnUUH2rU="
   },
-  "io/micronaut#micronaut-http-client/5.2.25": {
-   "jar": "sha256-OjW7O2y+7fa40ZZg6kFog9WQt6mSA2P375BD/+CWuIw=",
-   "module": "sha256-97Q88XREtfJXUmf5/v0C8vUEf007ZbOgJgsMTfYFSjA=",
-   "pom": "sha256-H57fHRrG3GRKh9O4wrgdax9oWDu92NCvuAM/tDjvwPI="
+  "io/micronaut#micronaut-http-client/5.2.27": {
+   "jar": "sha256-lSAOoR64WpuYuWfWAQ5m4vfrXGIYI8QX8LLCPI+ASzU=",
+   "module": "sha256-HCwBZWt3YpcmVxHumZbOhNFVsUugtYBPy6khHFIVApM=",
+   "pom": "sha256-1j/v5zSy12a7BCi0L27KJv3yzTNvgr+DV4TkW7bDT+I="
   },
-  "io/micronaut#micronaut-http-netty/5.2.25": {
-   "jar": "sha256-QO/kj/7OpkNdxCFyVtnT4MqKZa/mwTp5k8EaIU//ni0=",
-   "module": "sha256-GnNq0rQe4NC2k818Riv5zaKIIwQqGehp1y3AOrgosKc=",
-   "pom": "sha256-PIquUbM+tSHTB8ekBltZ4K3Dpm24zu3M2M1BbTWTe4w="
+  "io/micronaut#micronaut-http-netty/5.2.27": {
+   "jar": "sha256-M+1oO14jDdm0g/A50jMF2bY23xUnPAZEbF1x2iSYcjU=",
+   "module": "sha256-YDP+5OuAwmYS0l8Er296QyQiGd14DF86uZn5SOomyQU=",
+   "pom": "sha256-LL7Ru1Gzw6Pbex0lwfYuFalpsd1EmAIgl37N2kTtb20="
   },
-  "io/micronaut#micronaut-http-server-netty/5.2.25": {
-   "jar": "sha256-4m2L/zzPvgguxiw7id0fUyXrI6G+O7jHHhp7WIAUYWw=",
-   "module": "sha256-M4J107HsdEOX5B67/IiZP6AT88A4MTpX2slFlgTg4Gg=",
-   "pom": "sha256-7pp0zRKaAg75+Ari5yJixj8BhM5wZEuyJH+uucj2mg8="
+  "io/micronaut#micronaut-http-server-netty/5.2.27": {
+   "jar": "sha256-psSTAreRwta1RooRrE7r4AMQE0KrkO5TK2Ptnn/2A9Q=",
+   "module": "sha256-eClWSaEwglX+kKi1QehpgYdCT7Zpf1iWiENn7syCfIE=",
+   "pom": "sha256-teYzTMf0Mq2XgF6EM2e8Yad/mYGLsUuw9ojkn/5Jvzs="
   },
-  "io/micronaut#micronaut-http-server/5.2.25": {
-   "jar": "sha256-4/eVsUtpC9qeyLkigKGVJkO5UUTwP7soHqkh+LImOAc=",
-   "module": "sha256-0SiP3g2PA6rVx41PyCcW3aHGGUFwvlDfgCS7dfs1ckI=",
-   "pom": "sha256-stQnT0h5bkgoVLG2fPIQfDH+9ToRs5V2W8ZP7eqwsek="
+  "io/micronaut#micronaut-http-server/5.2.27": {
+   "jar": "sha256-CSe3NiqEDUesNNt4eXafjlbCDvWB1D4mt3kIQt883Hs=",
+   "module": "sha256-GbApXPeA14VQeLCRdVd03Pig+tirn7/jAP8JhiUOidg=",
+   "pom": "sha256-tfUiswV8MH4+eLyAz4hKpUxQKJqHpyIZn0YAmAVf0Ws="
   },
-  "io/micronaut#micronaut-http-validation/5.2.25": {
-   "jar": "sha256-skPyJcuaFquQCWAZofoaAfrlAFxQ9aE97rwGu64EgWM=",
-   "module": "sha256-EFJqGLcdBvsDXad5Kjzxz6u+w8atn3tMtK+hE1+YwkQ=",
-   "pom": "sha256-CETXmX+Wb1uRjiQoMOmiESg0mAXI9NctQr2wt2XAz3c="
+  "io/micronaut#micronaut-http-validation/5.2.27": {
+   "jar": "sha256-omjdyc5nqx0NDYM8K8ccet8ScZ2AKvEr58gRhYMGWtw=",
+   "module": "sha256-SCUcPTw63+BtEdZSXKoNK3kaTR8z8bH2xd6BtynvVjc=",
+   "pom": "sha256-esxl+woW1hKH91nFL0CuJB3LmoEPoz5qi3/XWj3NOys="
   },
-  "io/micronaut#micronaut-http/5.2.25": {
-   "jar": "sha256-5zsaqdL0C7sfLJVdiwPk9zyS6hBex0P2QGeJ75EL6I8=",
-   "module": "sha256-0D6gSl+h9iU2sDwYBk4aSMMibqpDFa1Z282svZtIL3Y=",
-   "pom": "sha256-O8BAoH1BPkwB1D66YQdm7T155rumu8IfyEZmzvmDvq8="
+  "io/micronaut#micronaut-http/5.2.27": {
+   "jar": "sha256-RZSl85dvGnczmYk3iuCxv+SOu+i/iYWPeqO3mwy6l5w=",
+   "module": "sha256-BEaEKBiNFNxAWXLvHEuIDnmbz1YHR1gKzU7EoVLXhcA=",
+   "pom": "sha256-cwIyn9O+tKVJX3KY/RYv1bfHi+tvi0NNy9SDhYwt2tQ="
   },
-  "io/micronaut#micronaut-inject-kotlin/5.2.25": {
-   "jar": "sha256-5KqssuNNEuOm9uRoqOYh7hH7fnHGnY691l1+IuHB9yc=",
-   "module": "sha256-ImHy/2kpzNbqyThQmgf6AinubX2hUUxR2mOuSXX98dw=",
-   "pom": "sha256-GuHql4cr81c1Gu/ViR9UoCL//vuxOfWxYQw7fEyBemA="
+  "io/micronaut#micronaut-inject-kotlin/5.2.27": {
+   "jar": "sha256-OigCHoqDFo4POrPd1VbDKJQolP5A/3omGQB+C/JFjpI=",
+   "module": "sha256-pSxwtRG0SYezl3fayrdU+qGyfeBWh7jbHLzMcPQSlxw=",
+   "pom": "sha256-eL8SBFSAbXciFzkYEbYd8RuC//2vrzP7uV1bWHTQ9vw="
   },
-  "io/micronaut#micronaut-inject/5.2.25": {
-   "jar": "sha256-FRSnW+BHrBvmWcu2R3U9d/tUEYgt2r9ndl2OhMS4oZU=",
-   "module": "sha256-ojUow0d3nOEZcAEyzhTzrbXRSOMaqWrV9yqjE71C+EI=",
-   "pom": "sha256-9mjIMA1qJz4O+ebRt1CNLdpSEvn2dY5K8+omJgpZ7fM="
+  "io/micronaut#micronaut-inject/5.2.27": {
+   "jar": "sha256-PafBbx7vFtzgi/2ImxieR29MLaSOOSgiqgMqEmolQ4o=",
+   "module": "sha256-JF3RzRnYNG+vgu07vxe8yZycyNY4qkELfKzfa9PxKVA=",
+   "pom": "sha256-s2MP/s4oTOH/wwu3TXOCP+/9/RNlPkvn3NPbRZAiEDA="
   },
-  "io/micronaut#micronaut-jackson-core/5.2.25": {
-   "jar": "sha256-SN5cb3rm0eLgUrZPodjYX1gkdhggZClXClUCR0i5c2o=",
-   "module": "sha256-sqrvlMoDdnBMEl/LAKi0QxuRsh16F8fLCXQeJkJT8NY=",
-   "pom": "sha256-vFho157mtfXqA+1ezZXNueBKfFPElgqo0OClWbR8maA="
+  "io/micronaut#micronaut-jackson-core/5.2.27": {
+   "jar": "sha256-z0Ci70LNe+3UG9keZt0oGuE2SORAuB1sPFB2xK1ybgo=",
+   "module": "sha256-b7w1i4ne9u0hyWRM1sokVDi/XYYRYK/FaKPl4LVqgVo=",
+   "pom": "sha256-NsQCwWVApZgos70de8CB3EuGwQUi5fpFDz7Hiul81w0="
   },
-  "io/micronaut#micronaut-json-core/5.2.25": {
-   "jar": "sha256-6Tmq/19AqQBiMz384V5LzDE6uHakOQ/qkzGc+j9wPSQ=",
-   "module": "sha256-iYyFrPKMG0pJB84uXDLFW/s3Ynw5crbmPgYWEhfDOdk=",
-   "pom": "sha256-XTKdcNDdLYH5XG1+WmtxzJGK/+v1ie4qaZj0ylFftTU="
+  "io/micronaut#micronaut-json-core/5.2.27": {
+   "jar": "sha256-f5OGUhAWEfMRrd1/oIOA4+gbM9nz/O1hXhviddV2DjY=",
+   "module": "sha256-13xqYeA8Nxx/B3lbgrEPs1UfsLlTmfdCC05csrLhwN8=",
+   "pom": "sha256-KAZ3zJFO3LrSm38SQ7C/E5jkKmY7Bf91tQJBaaq77Do="
   },
-  "io/micronaut#micronaut-retry/5.2.25": {
-   "jar": "sha256-BjLbDUo7zxkIHxbQG/H23eWoeTGGyzafhPHOHmt+Dj4=",
-   "module": "sha256-l2yVZ9Iav77mMRNvc3xsoX5V9vq8VN6h+uZUzCNCcVw=",
-   "pom": "sha256-tcAyU6tp9udkMd165PHcIhHMKRuay19XR68e2nL1MAc="
+  "io/micronaut#micronaut-retry/5.2.27": {
+   "jar": "sha256-j4VfgDhKbfvFWgKfiZb+2aCObFdE3WvB11UT0BJL3cU=",
+   "module": "sha256-0H0odPT3LZrXRHgWeaeZYCrivEHX54fvYifkmeTCC5w=",
+   "pom": "sha256-w57EiSHxv+zwREv2wdNTX7i+9ZjM3K5JWlvNEKy1Hqk="
   },
-  "io/micronaut#micronaut-router/5.2.25": {
-   "jar": "sha256-Po+Ek/bugZ+XFcnvDJW2ZNV4vHU6G8/n4C//ep6cNs0=",
-   "module": "sha256-uDGQJYfGvC3CDwrJyRaQCGX4XBnv4W8ZmcBC2u72sA0=",
-   "pom": "sha256-PCh/B1dTBg9X1Xx6xjR3mfeSrYMlSdTSbCVAlXq1knY="
+  "io/micronaut#micronaut-router/5.2.27": {
+   "jar": "sha256-2JLGRDI4k9173hF5aZ7vPZB1y6chPDFKbn1uSTEd9GE=",
+   "module": "sha256-DHPZ77htH+dRVfAksCjRVQRmYCjeRiKnMAqqMq3w/RU=",
+   "pom": "sha256-bcR6wFWJddwhpI6DGEkN6ijOmrSlzKKUvII02k1dhu8="
   },
-  "io/micronaut#micronaut-websocket/5.2.25": {
-   "jar": "sha256-/HhMmd2WdPCHWWHsYuPvpOWybdosWsklM4+mqFfpRuU=",
-   "module": "sha256-ffuFy8IodiZb9e1o/43LMjGCL8OjlDKLnmhsCqVm5Tc=",
-   "pom": "sha256-QG+e6Ii6vAGWAU/6Py+LmgXF9R/bLjJjkoOEoKAPFRE="
+  "io/micronaut#micronaut-websocket/5.2.27": {
+   "jar": "sha256-qWv2k4gAUwTPviwrR87jGSglsLR/KnJbuWPleMwJu/0=",
+   "module": "sha256-DXzIiDSEbg4/cgkbYoHttvGZWqLMPxXREUvEdgPrrI4=",
+   "pom": "sha256-drqH69yjtEbLwwXXRk7DGsvcesTOhivSNEHmv/G3pXo="
   },
   "io/micronaut/acme#micronaut-acme-bom/6.1.0": {
    "module": "sha256-0RPUFGzJRPHzEDzz2rXyCbVPd7ynGziM8p8R/BytQ78=",
@@ -1023,9 +1023,9 @@
    "module": "sha256-v+FNIbLeIIQrLRO27g22FuChx1e2bhDrCJLvhGOrmmk=",
    "pom": "sha256-A+uudh7poPt3/4LqXo3cb0QiWmXSp3C4eqt4eW6eQSU="
   },
-  "io/micronaut/platform#micronaut-platform/5.2.8": {
-   "module": "sha256-5nePq+GRqTWfRhBZSCF3yHIjznn2GSCWTFIcMJudBSw=",
-   "pom": "sha256-mfOzMyOP5ctppP+qS6Ot/JSIMWYZx62W7opCKGysJsk="
+  "io/micronaut/platform#micronaut-platform/5.2.9": {
+   "module": "sha256-ad2fah1nbCmMlpV0FXrXNeZc+mfnCXuW+XxVAOucbLM=",
+   "pom": "sha256-ZmNcEw0KxzIXpywDAmJR3IazVPiBmDKtNYl8n/6+i20="
   },
   "io/micronaut/problem#micronaut-problem-json-bom/5.1.0": {
    "module": "sha256-uNbmg1sLYZ/jRShP86/rvjhQJTh+0/+CxRDw7EKrfV0=",
@@ -1068,9 +1068,9 @@
    "module": "sha256-UCHQMi151/l/STSw/AO95al5qbXXgm3k2aKZvPvybSI=",
    "pom": "sha256-0lqc2Vwpp0dSJHmwK63wEHiVO94WOdqZMf34N8DmQls="
   },
-  "io/micronaut/security#micronaut-security-bom/5.4.3": {
-   "module": "sha256-ipywetLPuPuop/g6ZzvDTEHUYHhBpNxRbSn1ihied8U=",
-   "pom": "sha256-Arpf8c5vhdT+kZ4eKDcIo7fkgXSpw9w9JytZA3OEebk="
+  "io/micronaut/security#micronaut-security-bom/5.4.4": {
+   "module": "sha256-7e1si7TJ5/Wk1l2LH2HwVyhl8P7G85z9dyN2AU1fp/U=",
+   "pom": "sha256-5uazG0LRrqtH3UB5xNxNyOHzmiRnz0PY7tOTOmyLhlE="
   },
   "io/micronaut/serde#micronaut-serde-api/3.2.6": {
    "jar": "sha256-U9hOD6Vqd1vfQgZd9qhvgBLnbGQQe/xdERobVf8eauo=",
