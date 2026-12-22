@@ -1,7 +1,7 @@
 plugins {
     id("org.jetbrains.kotlin.jvm") version "2.5.0"
     id("org.jetbrains.kotlin.plugin.allopen") version "2.5.0"
-    id("com.google.devtools.ksp") version "2.3.15"
+    id("com.google.devtools.ksp") version "2.3.16"
     id("io.micronaut.application") version "5.1.0"
     id("com.gradleup.shadow") version "9.6.1"
     id("io.micronaut.aot") version "5.1.0"
