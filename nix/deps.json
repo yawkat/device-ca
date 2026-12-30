@@ -834,9 +834,9 @@
    "module": "sha256-OOOemLbCNqC6q7VutrG/hgSJGb7I2Zfp4lhFTG/zohk=",
    "pom": "sha256-qHWyCcrapWHImE2/1pPplH/x684AXWwo/4MkVXYRrFg="
   },
-  "io/micronaut/aws#micronaut-aws-bom/5.1.1": {
-   "module": "sha256-KGwx/zOFWJagU007WHQ25EyaqiHD8UEiEfTzjZWyfKg=",
-   "pom": "sha256-tvBnHceCjOdlJA1oRWWNozXki0P1SGhLxw/ycOZvlDQ="
+  "io/micronaut/aws#micronaut-aws-bom/5.1.2": {
+   "module": "sha256-KPtuVRhqNZ0KAcVeAy/urI6V8OXVVuRb/uEoACrrqx0=",
+   "pom": "sha256-Afehm9Lz2BO24rNPN/64Nhs0C8Q4RBtV1pwAXPbsaSI="
   },
   "io/micronaut/azure#micronaut-azure-bom/6.2.0": {
    "module": "sha256-bL2d1M6XgbIneC9VB8xX8Y4ma1WKNLpEtBajFNvCwMk=",
@@ -1003,9 +1003,9 @@
    "module": "sha256-bvMvRxbVUCfote+EJKeQ9BmWL2z5a7f/oildpzw3pgg=",
    "pom": "sha256-kvZj8CG9+7K6h/qfBDY09pdav5jpfVAT9AlbCVSTy5c="
   },
-  "io/micronaut/openapi#micronaut-openapi-bom/7.3.2": {
-   "module": "sha256-InbGBif3d43ZxKd4Xn58RRKIJzQ/KfsxmE1xbqXE/9s=",
-   "pom": "sha256-Jeuf6joGXELc7x989WcKNFimYns8Zwt1FhAj+204GYo="
+  "io/micronaut/openapi#micronaut-openapi-bom/7.3.3": {
+   "module": "sha256-DnPHvm1usOG0hnBy0jXdANpmy5Ve/hGGeTAm5BIlYPM=",
+   "pom": "sha256-FL5+gRklbTQ7cAPGzEG+Ghp0pC6hIup3NW+XRhIoedw="
   },
   "io/micronaut/openrewrite#micronaut-openrewrite-bom/1.1.0": {
    "module": "sha256-IYSYfjxIdYZLgOKewJzd4/yLpdksL7w6pO5NbGR468A=",
@@ -1023,9 +1023,9 @@
    "module": "sha256-v+FNIbLeIIQrLRO27g22FuChx1e2bhDrCJLvhGOrmmk=",
    "pom": "sha256-A+uudh7poPt3/4LqXo3cb0QiWmXSp3C4eqt4eW6eQSU="
   },
-  "io/micronaut/platform#micronaut-platform/5.2.10": {
-   "module": "sha256-i93iaDV1Nt4NlfVkZ/Hs+7Zn8jVAQqFOsRu3hwuVUcI=",
-   "pom": "sha256-qRs+Hc7WL8u6eXGhoTamUjIu+LNpjm/U08X55k1XYlc="
+  "io/micronaut/platform#micronaut-platform/5.2.11": {
+   "module": "sha256-MOoo5YHbrFk1+Wv9iFi0huK0NCKWF3vKI/L2TCjNlrk=",
+   "pom": "sha256-7mqVPWkyTwgRnaAcWvOXx+IMZXfCQfM14Qp7UpiMF34="
   },
   "io/micronaut/problem#micronaut-problem-json-bom/5.1.0": {
    "module": "sha256-uNbmg1sLYZ/jRShP86/rvjhQJTh+0/+CxRDw7EKrfV0=",
@@ -1096,9 +1096,9 @@
    "module": "sha256-juEATKxItGl6KxsUC0TXZNUPSU/3pA3zHwoF206YnlY=",
    "pom": "sha256-b7pGYlguUlcNsgZT82bBqYFanvmvAMXPdSVzxqMw71M="
   },
-  "io/micronaut/servlet#micronaut-servlet-bom/6.2.3": {
-   "module": "sha256-YSVib2DKLHj7ixLF6kGE4YU3KDo1Ea7Qv/QA79w859M=",
-   "pom": "sha256-KAPLph7Df2kPqleqTLlw5mSOaXhh4NVOjW1VGhxNTBg="
+  "io/micronaut/servlet#micronaut-servlet-bom/6.2.4": {
+   "module": "sha256-1DoKRxOBFf3oOoDeNDLfGPSWpQQvYO0EU0jqmlUbtbM=",
+   "pom": "sha256-mLW2asyd8AFaD/xP4QrMlX6AKUkQGTtKaGf+8ujOHCI="
   },
   "io/micronaut/session#micronaut-session-bom/5.2.0": {
    "module": "sha256-5O+NfooB03/HTrkwuU84Att+C3ye0gtFgeapAfJZoG4=",
@@ -1610,11 +1610,11 @@
   "org/testcontainers#testcontainers-bom/2.0.5": {
    "pom": "sha256-u7oTdgIfv04UZjph8QzRr/FKXXT7VfGhS+b9beg9fu8="
   },
-  "software/amazon/awssdk#aws-sdk-java-pom/2.54.3": {
-   "pom": "sha256-s4f8qCtFE2RwOY+EpdsNSCUvYzZy12KF3VEF3Lb2uqk="
+  "software/amazon/awssdk#aws-sdk-java-pom/2.54.6": {
+   "pom": "sha256-nY64sSgaiWgyCGl/2gDpHGa/S3iD8FpEppATU39lyUE="
   },
-  "software/amazon/awssdk#bom/2.54.3": {
-   "pom": "sha256-Fw8bB1hNuCg4Coy1mzjLCl2q3vIsQ80e4tdx+eBch+0="
+  "software/amazon/awssdk#bom/2.54.6": {
+   "pom": "sha256-3B970C9arOvBsNjRoqxnjiKegRWlQxOEMsvBnhGyX7k="
   },
   "tools/jackson#jackson-base/3.2.3": {
    "pom": "sha256-j3znOrVg+1LFRcRIdq5gLxjrq9GCF6snRvF/Zay22ik="
